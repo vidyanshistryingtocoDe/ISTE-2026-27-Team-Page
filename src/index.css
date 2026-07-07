@@ -11,17 +11,17 @@ body {
 }
 
 ::selection {
-  @apply bg-violet-500/40 text-white;
+  @apply bg-darkblue-500/40 text-white;
 }
 
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #050308;
+  background: #040308;
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(#8b5cf6, #3ff0ff);
+  background: linear-gradient(#12356D, #3ff0ff);
   border-radius: 8px;
 }
 
@@ -32,7 +32,7 @@ body {
   }
 
   .glow-border {
-    @apply border border-violet-500/30 transition-colors duration-300;
+    @apply border border-darkblue-500/30 transition-colors duration-300;
   }
 
   .glow-border:hover,

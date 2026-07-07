@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 /**
  * Premium faculty card. Lays out image + copy side-by-side on desktop,
- * stacked on mobile. Glassmorphism panel with a violet-to-blue glow on hover.
+ * stacked on mobile. Glassmorphism panel with a darkblue-to-blue glow on hover.
  */
 function FacultyCard({ faculty, index = 0 }) {
   const { image, name, position, description } = faculty;
@@ -27,7 +27,7 @@ function FacultyCard({ faculty, index = 0 }) {
       />
 
       <div className="relative w-full shrink-0 md:w-72">
-        <div className="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-violet-900/40 to-surface md:aspect-auto md:h-full">
+        <div className="aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-darkblue-900/40 to-surface md:aspect-auto md:h-full">
           {image ? (
             <img
               src={image}

@@ -16,7 +16,7 @@ function ExecutiveCard({ executive, index = 0 }) {
       className="group relative rounded-2xl p-[1px] transition-transform duration-300 hover:-translate-y-1.5"
       style={{
         background:
-          "linear-gradient(135deg, rgba(139,92,246,0.5), rgba(63,240,255,0.3))",
+          "linear-gradient(135deg, rgb(197,174,253, 0.5), rgba(63,240,255,0.3))",
       }}
     >
       <div className="glass-panel relative flex h-full flex-col overflow-hidden rounded-2xl">
@@ -30,7 +30,7 @@ function ExecutiveCard({ executive, index = 0 }) {
           className="absolute right-3 top-3 h-3 w-3 border-r border-t border-neon-blue/50"
         />
 
-        <div className="relative aspect-square w-full overflow-hidden bg-gradient-to-br from-violet-900/40 to-surface">
+        <div className="relative aspect-square w-full overflow-hidden bg-gradient-to-br from-darkblue-900/40 to-surface">
           {image ? (
             <img
               src={image}

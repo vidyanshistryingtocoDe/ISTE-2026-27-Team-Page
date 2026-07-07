@@ -34,7 +34,7 @@ function TeamTabs({ tabs, activeKey, onChange }) {
               <motion.span
                 layoutId="team-tab-pill"
                 transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                className="absolute inset-0 rounded-full bg-gradient-to-r from-violet-600/70 to-neon-blue/30 shadow-glow-violet"
+                className="absolute inset-0 rounded-full bg-gradient-to-r from-darkblue-600/70 to-neon-blue/30 shadow-glow-darkblue"
               />
             )}
             <span className="relative z-10 flex items-center gap-2">

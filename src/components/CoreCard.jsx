@@ -28,7 +28,7 @@ function CoreCard({ core, index = 0, aspect = "aspect-[3/4]" }) {
           <div
             role="img"
             aria-label={`Portrait placeholder for ${name}`}
-            className="flex h-full w-full items-center justify-center bg-gradient-to-br from-violet-900/40 to-surface font-display text-2xl text-white/20"
+            className="flex h-full w-full items-center justify-center bg-gradient-to-br from-darkblue-700/40 to-surface font-display text-2xl text-white/20"
           >
             {name
               .split(" ")
